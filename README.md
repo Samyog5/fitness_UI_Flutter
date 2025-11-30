@@ -1,76 +1,62 @@
-🏋️‍♀️ Fitness & Diet App - Flutter UI
-A modern and responsive Fitness and Diet tracking application built using Flutter. This project focuses on a clean and engaging user interface (UI) to display recommended diets, popular recipes, and health categories.
+# 🍽️ Fitness UI Flutter App
 
-✨ Features
-Category List: Horizontally scrollable list of diet categories.
+A beautifully designed **Flutter Fitness UI** showcasing categories, diet recommendations, and popular meal plans.  
+This project demonstrates clean UI development using Flutter, SVG assets, and modular architecture.
 
-Diet Recommendations: Vertical list of recommended diets with detailed information (Level, Duration, Calories).
+---
 
-Popular Diets: Scrollable list of popular diet plans with toggle-like selection.
+## 🚀 Features
 
-Custom AppBar & Search Bar: Clean, modern design with custom icon assets.
+- 🔍 **Search Bar** with filter icon  
+- 🧩 **Category Section** (Horizontal scroll)  
+- 🥗 **Recommended Diet Section** (Horizontal cards)  
+- ⭐ **Popular Diets Section** (Vertical list with box shadow effect)  
+- 🎨 Smooth UI using gradients, shadows & SVGs  
+- 📦 Uses modular models (`CategoryModel`, `DietModel`, `PopularDietsModel`)
 
-Responsive UI: Built with Flutter widgets (ListView, Container, etc.) to adapt to different screen sizes.
+---
 
-SVG Support: Uses flutter_svg for scalable and high-quality vector graphics.
+## 📸 Screenshots
+![Home Screen](Screenshot_1764486485.png) ![Home Screen](Screenshot_1764486478.png)
 
-🛠️ Technologies Used
-Language: Dart
 
-Framework: Flutter
+---
 
-UI/UX: Material Design
+## 🛠️ Tech Stack
 
-Dependencies:
+- **Flutter**
+- **Dart**
+- `flutter_svg` for SVG assets
+- Custom Model classes for modular data
 
-flutter_svg: For displaying SVG assets.
+---
 
-🚀 Getting Started
-Follow these steps to set up the project locally.
+## 📁 Folder Structure
 
-Prerequisites
-Flutter SDK: Make sure you have the Flutter SDK installed.
+├── models/
+│ ├── category_model.dart
+│ ├── diet_model.dart
+│ └── popular_model.dart
+├── pages/
+│ └── home_page.dart
+├── assets/
+│ ├── icons/
+│ └── images/
+└── main.dart
 
-Dart SDK: Automatically included with Flutter.
 
-Code Editor: VS Code or Android Studio recommended.
+---
 
-1. Clone the repository
-Bash
+## 📦 Installation & Running the App
 
+1. Clone the repository:
+
+```bash
 git clone https://github.com/Samyog5/fitness_UI_Flutter.git
-cd fitness
-
-2. Install Dependencies
-Run the following command to fetch all required packages:
-
-Bash
-
+cd fitness_UI_Flutter
 flutter pub get
-3. Run the App
-Execute the app on a connected device or emulator:
-
-Bash
-
 flutter run
-📂 Project Structure
-The key files and directories are organized as follows:
 
-.
-├── android/
-├── ios/
-├── lib/
-│   ├── main.dart
-│   ├── models/           # Data models (CategoryModel, DietModel, PopularDietsModel)
-│   └── screens/
-│       └── home_page.dart  # Main UI implementation (HomePage)
-└── assets/
-    └── icons/            # SVG icons used throughout the app
-Note on Assets
-This project relies on local SVG assets. Ensure that the paths specified in pubspec.yaml (where assets are declared) and in the code (e.g., 'assets/icons/Search.svg') match your local file structure.
 
-🤝 Contribution
-Feel free to fork the repository and submit pull requests. All contributions, feature suggestions, or bug reports are welcome!
 
-📜 License
-This project isn't Licensed.
+
